@@ -30,6 +30,21 @@ Arbisoft is a design-first solutions partner for digital leaders who value digit
 
 Open edX · Moodle · Django · FastAPI · Wagtail · Strapi · React · React Native · Apache DevLake · Apache Superset · Kubernetes · LangGraph · LangChain · Odoo · Saleor · Elasticsearch · OpenTofu
 
+
+## Core Capabilities
+
+**Stack Modernization** — Modernize legacy stacks at AI speed. AI-accelerated migration to modern, open technology — without disrupting the business that runs on the old one.
+
+**New Product Development** — From storyboard to scale in weeks. Design-first product development that compresses timelines from months to days, without cutting corners on quality.
+
+**Managed Services** — 24x7 infrastructure, wherever it lives. Round-the-clock operations across public cloud, private cloud, and on-prem, backed by real SLAs.
+
+**AI Gateways** — One gateway. Total control over enterprise AI. A single governed layer for cost, security, and performance across every model and every team.
+
+**Enterprise AI** — Turn systems of record into systems of intelligence. Data engineering and AI, built together, so agents are effective in production — not just in a demo. 
+
+
+
 ## Who we work with
 
 **Education** — MIT · Harvard University · Axim Collaborative · Wikimedia Foundation · Toastmasters International · SDAIA · Summit K12 · [2U/edX](https://arbisoft.com/case-studies/edx)
