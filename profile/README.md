@@ -1,6 +1,3 @@
-# Arbisoft
-
-**Design-led solutions, powered by open-source, accelerated by AI**
 
 Arbisoft is a design-first solutions partner for digital leaders who value digital sovereignty — the freedom to own, shape, and scale the technology that drives their business. For 19+ years, we've partnered with category leaders in EdTech, Travel, Healthcare, and FinTech to design, build, and scale software used by hundreds of millions of people.
 
